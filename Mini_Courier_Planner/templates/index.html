@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mini Courier Planner</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head><body>
+<header><h1>📦 Mini Courier Planner</h1>
+<p>Merge Sort → Knapsack → Dijkstra → Nearest-Neighbour route</p></header>
+<main>
+<section class="card"><h2>1. Vehicle &amp; warehouse</h2>
+<div class="row"><label>Capacity (kg)<input id="capacity" type="number" min="1" value="15"></label>
+<label>Warehouse<select id="warehouse"></select></label>
+<button class="ghost" id="loadSample">Load sample data</button></div></section>
+
+<section class="card"><h2>2. Locations</h2>
+<table id="locTable"><thead><tr><th>ID</th><th>Name</th><th></th></tr></thead><tbody></tbody></table>
+<button class="ghost" data-add="loc">+ Location</button></section>
+
+<section class="card"><h2>3. Roads</h2>
+<table id="roadTable"><thead><tr><th>From</th><th>To</th><th>Km</th><th></th></tr></thead><tbody></tbody></table>
+<button class="ghost" data-add="road">+ Road</button></section>
+
+<section class="card wide"><h2>4. Parcels</h2>
+<div class="scroll"><table id="parcelTable"><thead><tr><th>ID</th><th>Customer</th><th>kg</th><th>Value</th><th>Priority</th><th>Deadline</th><th>Destination</th><th></th></tr></thead><tbody></tbody></table></div>
+<button class="ghost" data-add="parcel">+ Parcel</button></section>
+
+<div class="actions"><button id="run">Plan deliveries</button></div>
+<div id="error" class="error" hidden></div>
+<div id="results" hidden></div>
+</main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>

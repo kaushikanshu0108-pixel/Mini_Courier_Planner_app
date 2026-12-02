@@ -1,0 +1,6 @@
+parcel_id,customer_name,weight,value,priority,deadline,destination
+P001,Aarav Sharma,5,100,1,2026-12-10,L3
+P002,Meera Patel,4,80,2,2026-12-11,L5
+P003,Rohan Singh,3,50,1,2026-12-12,L2
+P004,Neha Verma,2,15,3,2026-12-13,L5
+P005,Kiran Joshi,1,0,2,2026-12-14,L5

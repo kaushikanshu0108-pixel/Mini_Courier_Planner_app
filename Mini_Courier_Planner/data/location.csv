@@ -1,0 +1,7 @@
+location_id,connected_location,distance,location_name
+L1,L2,5,Warehouse
+L1,L3,7,Warehouse
+L2,L1,5,Delhi
+L3,L4,3,Pune
+L4,L5,4,Nagpur
+L5,L4,4,Mumbai
